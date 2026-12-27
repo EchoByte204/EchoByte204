@@ -21,11 +21,11 @@ function header(config, portrait, theme) {
   const bands = new Map();
   for (const cell of portrait) {
     const pencil = cell.shade === undefined ? p.levels[0] : p.photo[theme === 'dark' ? cell.shade : 6 - cell.shade];
-    const pixel = square(portraitX + cell.x * 8, portraitY + cell.y * 8, 6.5, pencil, 1.35);
+    const pixel = square(portraitX + cell.x * 8, portraitY + cell.y * 8, 7, pencil, 1.15);
     const band = cell.x + cell.y;
     bands.set(band, (bands.get(band) ?? '') + pixel);
   }
-  for (const [band, pixels] of bands) content += moving('pop', band * 0.013, pixels);
+  for (const [band, pixels] of bands) content += moving('pop portrait-band', band * 0.013, pixels);
   if (portrait.length < portraitGrid ** 2) {
     content += icon('github', 150, 143, 134, p.ink);
   }
@@ -53,7 +53,8 @@ function header(config, portrait, theme) {
     const { x, y } = points[index];
     return moving('pop', 0.24 + x * 0.032 + y * 0.011, pixel);
   }).join('');
-  const defs = `<clipPath id="letters">${nameShapes.join('')}</clipPath><linearGradient id="sweep">
+  const defs = `<style>.portrait-band { scale: none !important; }</style>
+  <clipPath id="letters">${nameShapes.join('')}</clipPath><linearGradient id="sweep">
     <stop offset="0" stop-color="${p.shine}" stop-opacity="0"/>
     <stop offset=".49" stop-color="${p.shine}"/>
     <stop offset="1" stop-color="${p.shine}" stop-opacity="0"/>

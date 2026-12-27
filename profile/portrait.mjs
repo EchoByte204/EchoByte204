@@ -44,29 +44,45 @@ function background(pixels) {
   return plain;
 }
 
+function cellLightness(pixels, x, y, samples, outline) {
+  const width = portraitGrid * samples;
+  let coverage = 0;
+  let lightness = 0;
+  for (let row = y * samples; row < (y + 1) * samples; row++) {
+    for (let col = x * samples; col < (x + 1) * samples; col++) {
+      const index = (row * width + col) * 4;
+      if (pixels[index + 3] < 128 || (outline && !inside((col + 0.5) / width, (row + 0.5) / width, outline))) continue;
+      coverage++;
+      lightness += 0.2126 * pixels[index] + 0.7152 * pixels[index + 1] + 0.0722 * pixels[index + 2];
+    }
+  }
+  return coverage > samples ** 2 / 2 ? lightness / coverage : null;
+}
+
 export async function loadPortrait(photo) {
   if (!photo?.path) return [];
   const location = new URL(photo.path, import.meta.url);
   const source = sharp(fileURLToPath(location)).autoOrient().toColourspace('srgb').ensureAlpha();
   if (photo.crop) source.extract(photo.crop);
-  const pixels = await source.resize(portraitGrid, portraitGrid, { fit: 'cover', position: sharp.strategy.attention })
+  const { outline } = photo;
+  // Sample the outline before averaging so background colors cannot spill into edge tiles.
+  const samples = outline ? 5 : 1;
+  const width = portraitGrid * samples;
+  const pixels = await source.resize(width, width, { fit: 'cover', position: sharp.strategy.attention, kernel: 'mitchell' })
     .raw().toBuffer();
-  const plain = photo.outline ? null : background(pixels);
+  const plain = outline ? null : background(pixels);
   const cells = Array.from({ length: area }, (_, index) => {
     const [x, y] = position(index);
-    const [red, green, blue, alpha] = pixels.subarray(index * 4, index * 4 + 4);
-    const visible = alpha >= 128 && (photo.outline
-      ? inside((x + 0.5) / portraitGrid, (y + 0.5) / portraitGrid, photo.outline)
-      : !plain.has(index));
-    return { x, y, lightness: visible ? 0.2126 * red + 0.7152 * green + 0.0722 * blue : null };
+    return { x, y, lightness: plain?.has(index) ? null : cellLightness(pixels, x, y, samples, outline) };
   });
   const values = cells.filter((cell) => cell.lightness !== null).map((cell) => cell.lightness).sort((a, b) => a - b);
   if (!values.length) return cells;
   const min = values[Math.floor(values.length * 0.045)];
-  const max = values[Math.floor(values.length * 0.976)];
+  const max = values[Math.floor(values.length * 0.94)];
   for (const cell of cells) {
     if (cell.lightness === null) continue;
-    cell.shade = Math.min(6, Math.max(0, Math.round(6 * (cell.lightness - min) / Math.max(1, max - min))));
+    const tone = Math.min(1, Math.max(0, (cell.lightness - min) / Math.max(1, max - min)));
+    cell.shade = Math.round(6 * tone ** 0.75);
   }
   return cells;
 }
