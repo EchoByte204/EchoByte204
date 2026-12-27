@@ -114,14 +114,14 @@ function stack(config, theme) {
   return { alt, svg: card.render(content) };
 }
 
-function stats(data, theme) {
-  const values = [
-    ['Commits', data.stats.commits], ['PRs', data.stats.pullRequests], ['Issues', data.stats.issues],
-    ['Stars', data.stats.stars], ['Repos', data.stats.repos],
-  ];
+export function statsCard(data, theme, hiddenStats = []) {
+  const labels = { commits: 'Commits', pullRequests: 'PRs', issues: 'Issues', stars: 'Stars', repos: 'Repos' };
+  const values = Object.entries(labels)
+    .filter(([key]) => !hiddenStats.includes(key))
+    .map(([key, label]) => [label, data.stats[key]]);
   const alt = `GitHub activity. ${data.sample ? 'Sample data. ' : ''}` +
     values.map(([label, value]) => `${label}: ${format.format(value)}`).join(', ') +
-    '. Commits, pull requests and issues cover 365 days. Stars and repositories are public totals.';
+    '. Activity covers 365 days. Stars and repositories are public totals.';
   const card = frame({ width: halfWidth, height: 382, alt, cycle: 12.3, theme });
   const { palette: p, text, title, badge } = card;
   let content = title('GitHub activity');
@@ -130,19 +130,20 @@ function stats(data, theme) {
   const block = 14;
   const pitch = 18;
   const maxRows = 10;
+  const columnRadius = values.length <= 3 ? 2 : 1;
   const max = Math.log1p(Math.max(1, ...values.map(([, value]) => value)));
   content += box(35, baseline + 5, 560, 1, p.border);
   for (const [index, [label, value]] of values.entries()) {
-    const x = 81 + index * 117;
+    const x = 315 + (index - (values.length - 1) / 2) * (585 / values.length);
     const height = value ? Math.max(1, Math.round(maxRows * Math.log1p(value) / max)) : 0;
     for (let row = 0; row < maxRows; row++) {
       const y = baseline - block - row * pitch;
-      for (let col = -1; col <= 1; col++) {
+      for (let col = -columnRadius; col <= columnRadius; col++) {
         const cellX = x - block / 2 + col * pitch;
         content += square(cellX, y, block, p.levels[0]);
         if (row < height) {
           const level = Math.min(4, 1 + Math.floor(row * 4 / height));
-          content += moving('drop', 0.12 + row * 0.095 + index * 0.07 + (col + 1) * 0.025,
+          content += moving('drop', 0.12 + row * 0.095 + index * 0.07 + (col + columnRadius) * 0.025,
             square(cellX, y, block, p.levels[level]));
         }
       }
@@ -361,7 +362,7 @@ export function cardRows(config, portrait, data, theme) {
     row(100, [card('header', header(config, portrait, theme))]),
     row(100, [card('about', about(config, theme))]),
     row(100, [card('stack', stack(config, theme))]),
-    row(49, [card('stats', stats(data, theme)), card('languages', languages(data, theme))]),
+    row(49, [card('stats', statsCard(data, theme, config.hiddenStats)), card('languages', languages(data, theme))]),
     row(100, [card('streak', streak(data, theme))]),
     row(100, [card('projects', projectsHeading(theme))]),
     row(49, projects.slice(0, 2)),

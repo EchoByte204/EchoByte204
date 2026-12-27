@@ -42,6 +42,7 @@
     { "name": "TypeScript", "icon": "typescript" },
     { "name": "Next.js", "icon": "nextdotjs" }
   ],
+  "hiddenStats": ["pullRequests", "issues"],
   "projects": [
     {
       "name": "Nexus AI",
