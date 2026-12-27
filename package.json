@@ -1,0 +1,22 @@
+{
+  "name": "echobyte-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "sharp": "0.34.5",
+    "simple-icons": "14.15.0",
+    "subset-font": "2.4.0"
+  },
+  "devDependencies": {
+    "saxes": "6.0.0"
+  }
+}

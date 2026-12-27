@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="226" viewBox="0 0 630 226" role="img" aria-label="MediScan AI · A chest X-ray research classifier with Grad-CAM visualizations. · Jupyter Notebook · Vision · ResNet50 · PyTorch">
+  <title>MediScan AI · A chest X-ray research classifier with Grad-CAM visualizations. · Jupyter Notebook · Vision · ResNet50 · PyTorch</title>
+  <style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');unicode-range:U+4d,U+65,U+64,U+69,U+53,U+63,U+61,U+6e,U+20,U+41,U+49,U+68,U+73,U+74,U+58,U+2d,U+72,U+79,U+6c,U+66,U+77,U+47,U+43,U+76,U+75,U+7a,U+6f,U+2e,U+4a,U+70,U+4e,U+62,U+6b,U+56,U+52,U+35,U+30,U+50,U+54;}
+  svg { --cycle: 12.42s; }
+  text { font-family: JB, monospace; }
+  .noise { opacity: .18; }
+
+  .pop,.drop,.flip,.draw { animation: pop var(--cycle) both infinite; transform-box: fill-box; transform-origin: center; }
+  .drop { animation-name: drop; }
+  .flip { animation-name: flip; }
+  .draw { animation-name: draw; transform-origin: center top; }
+  .shine { opacity: 0; animation: shine var(--cycle) both infinite; }
+  .noise { animation: noise var(--cycle) both infinite; }
+  @keyframes pop {
+    0%,2% { opacity: 0; scale: .58; }
+    7%,85% { opacity: 1; scale: 1; }
+    92%,100% { opacity: 0; scale: .8; }
+  }
+  @keyframes drop {
+    0%,2% { opacity: 0; transform: translateY(-16px); }
+    7%,85% { opacity: 1; transform: translateY(0); }
+    92%,100% { opacity: 0; transform: translateY(-7px); }
+  }
+  @keyframes flip {
+    0%,2% { opacity: 0; transform: scaleX(.04); }
+    7%,85% { opacity: 1; transform: scaleX(1); }
+    92%,100% { opacity: 0; transform: scaleX(.1); }
+  }
+  @keyframes draw {
+    0%,3% { opacity: 0; transform: scaleY(0); }
+    15%,85% { opacity: 1; transform: scaleY(1); }
+    92%,100% { opacity: 0; transform: scaleY(1); }
+  }
+  @keyframes shine {
+    0%,15% { opacity: 0; transform: translateX(0); }
+    18% { opacity: .34; }
+    33% { opacity: .34; }
+    39%,100% { opacity: 0; transform: translateX(960px); }
+  }
+  @keyframes noise {
+    0%,4% { opacity: .62; }
+    16%,85% { opacity: .18; }
+    94%,100% { opacity: .62; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pop,.drop,.flip,.draw,.shine,.noise { animation: none !important; }
+  }
+
+  </style>
+  <rect x="1" y="1" width="628" height="224" rx="13" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <rect x="1" y="164" width="628" height="61" rx="12" fill="#F5E6DE"/><rect x="1" y="164" width="628" height="22" rx="0" fill="#F5E6DE"/><rect x="2" y="164" width="626" height="1" rx="0" fill="#EAD3CC"/><rect x="28" y="22" width="52" height="52" rx="6" fill="#F7E8E0" stroke="#EAD3CC" stroke-width="1"/><g transform="translate(42 35) scale(1.0416666666666667)"><path d="M4 3h15v18H6a2 2 0 0 1-2-2zM4 17h15M8 7h7m-7 4h5" fill="none" stroke="#9A0B10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="94" y="60" font-size="29" fill="#1E0B0C" text-anchor="start" font-weight="700">MediScan AI</text><g transform="translate(567 35) scale(1.0416666666666667)"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="#9A0B10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><g class="pop" style="animation-delay:0.270s"><text x="29" y="108" font-size="21" fill="#7A5E5A" text-anchor="start">A chest X-ray research classifier with</text></g><g class="pop" style="animation-delay:0.370s"><text x="29" y="135" font-size="21" fill="#7A5E5A" text-anchor="start">Grad-CAM visualizations.</text></g><circle cx="36" cy="194" r="6.5" fill="#DA5B0B"/><text x="50" y="200" font-size="17" fill="#1E0B0C" text-anchor="start" font-weight="700">Jupyter Notebook</text><g class="flip" style="animation-delay:0.540s"><rect x="235.2" y="178" width="74.6" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="272.5" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">Vision</text></g><g class="flip" style="animation-delay:0.650s"><rect x="318.79999999999995" y="178" width="93.8" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="365.69999999999993" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">ResNet50</text></g><g class="flip" style="animation-delay:0.760s"><rect x="421.59999999999997" y="178" width="84.2" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="463.7" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">PyTorch</text></g>
+</svg>

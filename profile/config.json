@@ -1,0 +1,72 @@
+{
+  "username": "EchoByte204",
+  "name": "Abtahi",
+  "fullName": "Abtahi Sayed",
+  "role": "AI/ML Engineering & Data Science",
+  "location": "Bengaluru, India",
+  "photo": {
+    "path": "./github-avatar.jpg",
+    "crop": { "left": 114, "top": 80, "width": 151, "height": 151 },
+    "outline": [[0, 0.96], [0.07, 0.9], [0.27, 0.85], [0.39, 0.83], [0.39, 0.76], [0.34, 0.71], [0.3, 0.61], [0.26, 0.54], [0.24, 0.39], [0.24, 0.29], [0.27, 0.19], [0.34, 0.14], [0.45, 0.10], [0.59, 0.09], [0.70, 0.11], [0.75, 0.16], [0.77, 0.26], [0.76, 0.38], [0.73, 0.46], [0.73, 0.53], [0.7, 0.59], [0.66, 0.66], [0.63, 0.73], [0.65, 0.83], [0.79, 0.86], [0.90, 0.92], [0.96, 1], [0, 1]]
+  },
+  "about": [
+    { "message": "docs: record Nexus AI’s MCP tools and verification", "date": "2026-11-28" },
+    { "message": "test: add retrieval evaluation to AI Study Helper", "date": "2026-11-25" },
+    { "message": "ship: publish a browser-local AI workspace", "date": "2026-07-29" },
+    { "message": "init: start my degree in computer science", "date": "2022" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Next.js", "icon": "nextdotjs" }
+  ],
+  "projects": [
+    {
+      "name": "Nexus AI",
+      "url": "https://github.com/EchoByte204/Nexus_AI",
+      "description": "A local research workspace that searches your files and answers with citations.",
+      "language": "Python",
+      "tags": ["Local-first", "RAG", "MCP"]
+    },
+    {
+      "name": "AI Study Helper",
+      "url": "https://github.com/EchoByte204/AI_Study_Helper",
+      "description": "Turns PDFs and slides into cited explanations, study guides, and quizzes.",
+      "language": "Python",
+      "tags": ["EdTech", "OCR", "pgvector"]
+    },
+    {
+      "name": "MediScan AI",
+      "url": "https://github.com/EchoByte204/mediscan",
+      "description": "A chest X-ray research classifier with Grad-CAM visualizations.",
+      "language": "Jupyter Notebook",
+      "tags": ["Vision", "ResNet50", "PyTorch"]
+    },
+    {
+      "name": "Supplier Analysis",
+      "url": "https://github.com/EchoByte204/Supplier_Analysis",
+      "description": "Compares supplier profitability and stock turnover using sales and inventory data.",
+      "language": "Jupyter Notebook",
+      "tags": ["Analytics", "SQL", "Pandas"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "portfolio", "url": "https://abtahiportfolio.vercel.app/" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/EchoByte204" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sayedabtahi/" },
+    { "name": "Email", "icon": "email", "url": "mailto:abtahisayed2004@gmail.com" }
+  ]
+}

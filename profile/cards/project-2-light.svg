@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="226" viewBox="0 0 630 226" role="img" aria-label="AI Study Helper · Turns PDFs and slides into cited explanations, study guides, and quizzes. · Python · EdTech · OCR · pgvector">
+  <title>AI Study Helper · Turns PDFs and slides into cited explanations, study guides, and quizzes. · Python · EdTech · OCR · pgvector</title>
+  <style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2');unicode-range:U+41,U+49,U+20,U+53,U+74,U+75,U+64,U+79,U+48,U+65,U+6c,U+70,U+72,U+54,U+6e,U+73,U+50,U+44,U+46,U+61,U+69,U+6f,U+63,U+78,U+2c,U+67,U+71,U+7a,U+2e,U+68,U+45,U+4f,U+43,U+52,U+76;}
+  svg { --cycle: 12.16s; }
+  text { font-family: JB, monospace; }
+  .noise { opacity: .18; }
+
+  .pop,.drop,.flip,.draw { animation: pop var(--cycle) both infinite; transform-box: fill-box; transform-origin: center; }
+  .drop { animation-name: drop; }
+  .flip { animation-name: flip; }
+  .draw { animation-name: draw; transform-origin: center top; }
+  .shine { opacity: 0; animation: shine var(--cycle) both infinite; }
+  .noise { animation: noise var(--cycle) both infinite; }
+  @keyframes pop {
+    0%,2% { opacity: 0; scale: .58; }
+    7%,85% { opacity: 1; scale: 1; }
+    92%,100% { opacity: 0; scale: .8; }
+  }
+  @keyframes drop {
+    0%,2% { opacity: 0; transform: translateY(-16px); }
+    7%,85% { opacity: 1; transform: translateY(0); }
+    92%,100% { opacity: 0; transform: translateY(-7px); }
+  }
+  @keyframes flip {
+    0%,2% { opacity: 0; transform: scaleX(.04); }
+    7%,85% { opacity: 1; transform: scaleX(1); }
+    92%,100% { opacity: 0; transform: scaleX(.1); }
+  }
+  @keyframes draw {
+    0%,3% { opacity: 0; transform: scaleY(0); }
+    15%,85% { opacity: 1; transform: scaleY(1); }
+    92%,100% { opacity: 0; transform: scaleY(1); }
+  }
+  @keyframes shine {
+    0%,15% { opacity: 0; transform: translateX(0); }
+    18% { opacity: .34; }
+    33% { opacity: .34; }
+    39%,100% { opacity: 0; transform: translateX(960px); }
+  }
+  @keyframes noise {
+    0%,4% { opacity: .62; }
+    16%,85% { opacity: .18; }
+    94%,100% { opacity: .62; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pop,.drop,.flip,.draw,.shine,.noise { animation: none !important; }
+  }
+
+  </style>
+  <rect x="1" y="1" width="628" height="224" rx="13" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  <rect x="1" y="164" width="628" height="61" rx="12" fill="#F5E6DE"/><rect x="1" y="164" width="628" height="22" rx="0" fill="#F5E6DE"/><rect x="2" y="164" width="626" height="1" rx="0" fill="#EAD3CC"/><rect x="28" y="22" width="52" height="52" rx="6" fill="#F7E8E0" stroke="#EAD3CC" stroke-width="1"/><g transform="translate(42 35) scale(1.0416666666666667)"><path d="M4 3h15v18H6a2 2 0 0 1-2-2zM4 17h15M8 7h7m-7 4h5" fill="none" stroke="#9A0B10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="94" y="60" font-size="29" fill="#1E0B0C" text-anchor="start" font-weight="700">AI Study Helper</text><g transform="translate(567 35) scale(1.0416666666666667)"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="#9A0B10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><g class="pop" style="animation-delay:0.270s"><text x="29" y="108" font-size="21" fill="#7A5E5A" text-anchor="start">Turns PDFs and slides into cited explanations,</text></g><g class="pop" style="animation-delay:0.370s"><text x="29" y="135" font-size="21" fill="#7A5E5A" text-anchor="start">study guides, and quizzes.</text></g><circle cx="36" cy="194" r="6.5" fill="#3572A5"/><text x="50" y="200" font-size="17" fill="#1E0B0C" text-anchor="start" font-weight="700">Python</text><g class="flip" style="animation-delay:0.470s"><rect x="133.2" y="178" width="74.6" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="170.5" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">EdTech</text></g><g class="flip" style="animation-delay:0.580s"><rect x="216.79999999999998" y="178" width="45.8" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="239.7" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">OCR</text></g><g class="flip" style="animation-delay:0.690s"><rect x="271.59999999999997" y="178" width="93.8" height="31" rx="5" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/><text x="318.49999999999994" y="199" font-size="16" fill="#7A5E5A" text-anchor="middle">pgvector</text></g>
+</svg>
