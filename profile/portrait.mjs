@@ -59,6 +59,20 @@ function cellLightness(pixels, x, y, samples, outline) {
   return coverage > samples ** 2 / 2 ? lightness / coverage : null;
 }
 
+function sharpenLightness(cells, { x, y, lightness }) {
+  let total = 0;
+  let count = 0;
+  for (let row = Math.max(0, y - 1); row <= Math.min(portraitGrid - 1, y + 1); row++) {
+    for (let col = Math.max(0, x - 1); col <= Math.min(portraitGrid - 1, x + 1); col++) {
+      const neighbor = cells[offset(col, row)].lightness;
+      if (neighbor === null) continue;
+      total += neighbor;
+      count++;
+    }
+  }
+  return lightness + 0.75 * (lightness - total / count);
+}
+
 export async function loadPortrait(photo) {
   if (!photo?.path) return [];
   const location = new URL(photo.path, import.meta.url);
@@ -81,7 +95,9 @@ export async function loadPortrait(photo) {
   const max = values[Math.floor(values.length * 0.94)];
   for (const cell of cells) {
     if (cell.lightness === null) continue;
-    const tone = Math.min(1, Math.max(0, (cell.lightness - min) / Math.max(1, max - min)));
+    // Bring out facial details at the final tile size using only foreground neighbors.
+    const detail = sharpenLightness(cells, cell);
+    const tone = Math.min(1, Math.max(0, (detail - min) / Math.max(1, max - min)));
     cell.shade = Math.round(6 * tone ** 0.75);
   }
   return cells;
