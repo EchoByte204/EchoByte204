@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub activity. Commits: 162, PRs: 0, Issues: 0, Stars: 1, Repos: 22. Commits, pull requests and issues cover 365 days. Stars and repositories are public totals."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Repository languages. Jupyter Notebook: 72%, TypeScript: 15%, Python: 6.5%, JavaScript: 4.1%, CSS: 1.1%, Other: 1.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-ad566a64d266-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-ad566a64d266-light.svg"><img src="profile/cards/stats-ad566a64d266-light.svg" width="49%" alt="GitHub activity. Commits: 162, PRs: 0, Issues: 0, Stars: 1, Repos: 22. Commits, pull requests and issues cover 365 days. Stars and repositories are public totals."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-753793cf14b9-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-753793cf14b9-light.svg"><img src="profile/cards/languages-753793cf14b9-light.svg" width="49%" alt="Repository languages. Jupyter Notebook: 72%, TypeScript: 15%, Python: 6.5%, JavaScript: 4.1%, CSS: 1.1%, Other: 1.3%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar. 180 contributions, current streak 1 days (Dec 27), longest streak 2 days (Aug 4 – Aug 5)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-a5dc685bf107-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-a5dc685bf107-light.svg"><img src="profile/cards/streak-a5dc685bf107-light.svg" width="100%" alt="Contribution calendar. 180 contributions, current streak 1 days (Dec 27), longest streak 2 days (Aug 4 – Aug 5)."></picture>
 </p>
 
 <p align="center">
